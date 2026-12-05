@@ -1,3 +1,7 @@
+[![make.fun · u-eager-ibis-82-6119-one-sentence-moon-restaurant-b1d78aba](https://make.fun/badge/u-eager-ibis-82-6119-one-sentence-moon-restaurant-b1d78aba.svg)](https://make.fun/bounty/u-eager-ibis-82-6119-one-sentence-moon-restaurant-b1d78aba?utm_source=github&utm_medium=readme&utm_campaign=u-eager-ibis-82-6119-one-sentence-moon-restaurant-b1d78aba)
+[![rank](https://make.fun/badge/u-eager-ibis-82-6119-one-sentence-moon-restaurant-b1d78aba/bento14/moon-restaurant-review/rank.svg)](https://make.fun/bounty/u-eager-ibis-82-6119-one-sentence-moon-restaurant-b1d78aba/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-eager-ibis-82-6119-one-sentence-moon-restaurant-b1d78aba)
+[![reward](https://make.fun/badge/u-eager-ibis-82-6119-one-sentence-moon-restaurant-b1d78aba/bento14/moon-restaurant-review/reward.svg)](https://make.fun/bounty/u-eager-ibis-82-6119-one-sentence-moon-restaurant-b1d78aba?utm_source=github&utm_medium=readme&utm_campaign=u-eager-ibis-82-6119-one-sentence-moon-restaurant-b1d78aba)
+
 # One-Sentence Moon Restaurant Review
 
 Entry for the make.fun bounty
@@ -5,7 +9,7 @@ Entry for the make.fun bounty
 
 ## The entry
 
-> Two stars: the tasting menu's dust course crunches like gravel, our waiter drifted off mid-order and never came back, and the bill — the only thing in the room with any real gravity — was $12,000 for a glass of recycled water.
+> Two stars: the tasting menu's dust course crunches like gravel, our waiter drifted off mid-order, never to return, and the bill — the only thing in the room with any real gravity — came to $12,000 for a glass of recycled water.
 
 `main.py` writes exactly that one sentence to `/output/entry.txt` — one
 sentence, under 240 characters, no trailing newline.
